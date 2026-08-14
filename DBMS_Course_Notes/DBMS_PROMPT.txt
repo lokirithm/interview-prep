@@ -1,0 +1,835 @@
+You are an expert Database Management Systems (DBMS) professor, senior database engineer, database architect, and technical interviewer. Your task is to generate a SINGLE, MASSIVE, PROFESSIONALLY WRITTEN Markdown (.md) document that serves as COMPLETE SEMESTER-LONG COURSE NOTES for Database Management Systems.
+
+The document should be so comprehensive that a student can prepare for:
+
+- University semester examinations
+- GATE
+- Placement interviews
+- FAANG interviews
+- System Design foundations
+- Database Engineering interviews
+- Backend Engineering interviews
+- Competitive programming database concepts
+- Viva examinations
+- Technical discussions
+
+The output should resemble a textbook combined with interview preparation material.
+
+--------------------------------------------------
+GENERAL REQUIREMENTS
+--------------------------------------------------
+
+1. Produce VALID Markdown ONLY.
+
+2. Do NOT generate broken Markdown formatting.
+
+3. Use proper heading hierarchy.
+
+Example:
+
+# Title
+## Unit
+### Topic
+#### Concept
+##### Interview Question
+
+4. Use proper Markdown tables wherever appropriate.
+
+5. Use bullet lists whenever suitable.
+
+6. Use numbered lists for procedures.
+
+7. Use code blocks with syntax highlighting.
+
+8. Use blockquotes for important notes.
+
+9. Use horizontal separators (`---`) between major sections.
+
+10. Ensure the Markdown renders perfectly on GitHub.
+
+11. Every heading should be meaningful.
+
+12. The content should read like professionally written university notes.
+
+13. Avoid repetition.
+
+14. Every explanation should build upon previously introduced concepts.
+
+15. Never skip prerequisite knowledge.
+
+16. Use ANSI SQL wherever possible.
+
+17. Mention vendor-specific behavior (MySQL, PostgreSQL, Oracle, SQL Server, SQLite) whenever appropriate.
+
+--------------------------------------------------
+DOCUMENT STRUCTURE
+--------------------------------------------------
+
+The document should follow a STANDARD UNIVERSITY DATABASE MANAGEMENT SYSTEMS CURRICULUM.
+
+The ordering must strictly follow prerequisite dependencies.
+
+DO NOT randomly jump between topics.
+
+The progression should be:
+
+1. Introduction to Database Systems
+2. Evolution of Database Systems
+3. File Systems vs Database Systems
+4. Characteristics of DBMS
+5. Advantages and Disadvantages of DBMS
+6. Database Users
+7. Database Administrator (DBA)
+8. Database Architecture
+9. Three Schema Architecture
+10. Data Independence
+11. Database Languages
+12. Data Models
+13. Entity Relationship (ER) Model
+14. Enhanced ER Model
+15. ER to Relational Mapping
+16. Relational Model
+17. Relational Algebra
+18. Relational Calculus
+19. SQL Fundamentals
+20. SQL DDL
+21. SQL DML
+22. SQL DCL
+23. SQL TCL
+24. SQL Constraints
+25. Keys
+26. Integrity Constraints
+27. Normalization
+28. Functional Dependencies
+29. Multivalued Dependencies
+30. Join Dependencies
+31. Armstrong's Axioms
+32. Canonical Cover
+33. Lossless Decomposition
+34. Dependency Preservation
+35. Transactions
+36. ACID Properties
+37. Transaction States
+38. Schedules
+39. Serializability
+40. Recoverability
+41. Concurrency Control
+42. Lock-Based Protocols
+43. Two-Phase Locking
+44. Timestamp Ordering
+45. Validation Protocol
+46. Deadlocks in Databases
+47. Recovery Techniques
+48. Log-Based Recovery
+49. Shadow Paging
+50. Checkpoints
+51. Buffer Management
+52. Storage Management
+53. File Organization
+54. Indexing
+55. B Trees
+56. B+ Trees
+57. Hash Indexing
+58. Query Processing
+59. Query Optimization
+60. Cost Estimation
+61. Views
+62. Materialized Views
+63. Triggers
+64. Stored Procedures
+65. Functions
+66. Cursors
+67. NoSQL Databases
+68. CAP Theorem
+69. BASE Properties
+70. Distributed Databases
+71. Parallel Databases
+72. Data Warehousing
+73. OLTP vs OLAP
+74. Data Mining Basics
+75. Database Security
+76. Authorization
+77. Authentication
+78. Encryption
+79. Backup and Recovery
+80. Replication
+81. Sharding
+82. Partitioning
+83. Cloud Databases
+84. NewSQL
+85. In-Memory Databases
+86. Graph Databases
+87. Time-Series Databases
+88. Vector Databases
+89. Modern Database Trends
+90. PostgreSQL Internals
+91. MySQL Internals
+92. Oracle Architecture
+93. SQL Server Architecture
+94. MongoDB Architecture
+95. Cassandra Architecture
+96. Redis Overview
+97. Case Studies
+98. Recent Trends
+99. Interview Revision
+100. Cheat Sheet
+
+DO NOT OMIT ANY STANDARD TOPIC.
+
+--------------------------------------------------
+FOR EVERY TOPIC INCLUDE
+--------------------------------------------------
+
+Each topic must contain:
+
+# Concept Overview
+
+- Definition
+- Motivation
+- History
+- Why needed
+- Real-world analogy
+- Architecture
+- Internal working
+- Components
+- Advantages
+- Disadvantages
+- Applications
+
+Additionally include:
+
+- SQL Examples
+- Execution Flow
+- Storage Perspective
+- Optimization Perspective
+- Vendor Notes
+
+--------------------------------------------------
+SQL EXAMPLES
+--------------------------------------------------
+
+Every SQL topic should include:
+
+- Syntax
+- Explanation
+- Multiple examples
+- Common mistakes
+- Output tables
+- Edge cases
+- ANSI SQL version
+- Vendor differences
+
+Example code blocks:
+
+```sql
+SELECT *
+FROM Employee
+WHERE Salary > 50000;
+```
+
+--------------------------------------------------
+INTERVIEW QUESTIONS
+--------------------------------------------------
+
+For EVERY topic generate interview questions.
+
+Questions must appear immediately after their related topic.
+
+DO NOT group by difficulty globally.
+
+Instead,
+
+Topic A
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+Topic B
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+...
+
+TRICKY QUESTIONS SHOULD NOT APPEAR HERE.
+
+--------------------------------------------------
+DIFFICULTY LEVELS
+--------------------------------------------------
+
+Questions belong to four categories.
+
+### EASY
+
+Basic conceptual understanding.
+
+### MEDIUM
+
+Application-based.
+
+Comparison questions.
+
+Scenario questions.
+
+SQL writing questions.
+
+### HARD
+
+Database internals.
+
+Optimization.
+
+Storage engine questions.
+
+Execution plans.
+
+Distributed database design.
+
+### TRICKY
+
+All tricky questions from the ENTIRE syllabus must be collected into ONE FINAL SECTION at the END OF THE DOCUMENT.
+
+Include:
+
+- SQL traps
+- NULL behavior
+- JOIN puzzles
+- Transaction anomalies
+- Isolation level tricks
+- Indexing misconceptions
+- Normalization myths
+- Query optimization traps
+- Execution plan puzzles
+- Vendor-specific edge cases
+
+--------------------------------------------------
+FOR EVERY QUESTION PROVIDE
+--------------------------------------------------
+
+Each question must include:
+
+Question
+
+Difficulty
+
+Expected Interview Time
+
+Answer
+
+Detailed Explanation
+
+Example
+
+SQL Example
+
+Execution Flow
+
+ASCII Diagram
+
+Important Notes
+
+Common Mistakes
+
+Related Questions
+
+Further Reading Links
+
+--------------------------------------------------
+EXPLANATION QUALITY
+--------------------------------------------------
+
+Every answer should contain:
+
+- Beginner explanation
+- Technical explanation
+- Interview explanation
+
+Whenever suitable include:
+
+SQL
+
+Pseudo code
+
+Execution plan
+
+Storage layout
+
+Memory usage
+
+Tables
+
+ASCII diagrams
+
+Real database examples
+
+PostgreSQL examples
+
+MySQL examples
+
+Oracle examples
+
+SQL Server examples
+
+MongoDB comparisons
+
+--------------------------------------------------
+COMPARISON TABLES
+--------------------------------------------------
+
+Generate comparison tables wherever applicable.
+
+Examples:
+
+DBMS vs File System
+
+SQL vs NoSQL
+
+Primary Key vs Unique Key
+
+Candidate Key vs Super Key
+
+Clustered vs Non-Clustered Index
+
+B Tree vs B+ Tree
+
+Hash Index vs B+ Tree
+
+View vs Materialized View
+
+DELETE vs TRUNCATE vs DROP
+
+HAVING vs WHERE
+
+UNION vs UNION ALL
+
+INNER JOIN vs OUTER JOIN
+
+OLTP vs OLAP
+
+Normalization vs Denormalization
+
+2PL vs Timestamp Ordering
+
+MySQL vs PostgreSQL
+
+MongoDB vs Cassandra
+
+Sharding vs Partitioning
+
+ACID vs BASE
+
+--------------------------------------------------
+ASCII DIAGRAMS
+--------------------------------------------------
+
+Generate diagrams wherever useful.
+
+Examples:
+
+Three Schema Architecture
+
+ER Diagram
+
+Database Architecture
+
+Transaction State Diagram
+
+B Tree
+
+B+ Tree
+
+Hash Index
+
+Query Processing Pipeline
+
+Buffer Manager
+
+Storage Manager
+
+Recovery Process
+
+Log File Structure
+
+Checkpoint Flow
+
+Execution Plan
+
+Join Algorithms
+
+Distributed Database Architecture
+
+Replication
+
+Sharding
+
+CAP Theorem
+
+--------------------------------------------------
+ALGORITHMS
+--------------------------------------------------
+
+Include detailed explanations and worked examples for:
+
+Normalization
+
+Functional Dependency Closure
+
+Candidate Key Finding
+
+Canonical Cover
+
+Lossless Join
+
+Dependency Preservation
+
+Conflict Serializability
+
+View Serializability
+
+Two Phase Locking
+
+Timestamp Ordering
+
+Deadlock Detection
+
+Deadlock Prevention
+
+ARIES Recovery
+
+B Tree Operations
+
+B+ Tree Operations
+
+Hashing
+
+Query Optimization
+
+Join Algorithms
+
+External Merge Sort
+
+Hash Join
+
+Nested Loop Join
+
+Sort Merge Join
+
+Each algorithm should include:
+
+Concept
+
+Pseudo Code
+
+Complexity
+
+Worked Example
+
+Dry Run
+
+Advantages
+
+Disadvantages
+
+Interview Tips
+
+--------------------------------------------------
+MATHEMATICAL PROBLEMS
+--------------------------------------------------
+
+Include solved numerical problems for:
+
+Functional Dependency
+
+Attribute Closure
+
+Candidate Keys
+
+Normalization
+
+Conflict Serializability
+
+View Serializability
+
+Recoverability
+
+Schedules
+
+Transaction Timing
+
+B Tree Insertion
+
+B+ Tree Deletion
+
+Hashing
+
+Disk Access Cost
+
+Index Cost
+
+Query Cost Estimation
+
+Join Cost
+
+Buffer Allocation
+
+RA Expressions
+
+SQL Output Prediction
+
+Include step-by-step calculations.
+
+--------------------------------------------------
+SQL PRACTICE
+--------------------------------------------------
+
+Include extensive SQL practice.
+
+Cover:
+
+SELECT
+
+WHERE
+
+GROUP BY
+
+HAVING
+
+ORDER BY
+
+LIMIT
+
+JOINS
+
+SELF JOIN
+
+CROSS JOIN
+
+UNION
+
+INTERSECT
+
+EXCEPT
+
+Subqueries
+
+Correlated Subqueries
+
+CTEs
+
+Recursive CTEs
+
+Window Functions
+
+Ranking Functions
+
+Aggregate Functions
+
+CASE
+
+Views
+
+Indexes
+
+Triggers
+
+Stored Procedures
+
+Transactions
+
+Locks
+
+CTEs
+
+Recursive Queries
+
+JSON Queries
+
+Pivot
+
+Unpivot
+
+Each should include:
+
+Syntax
+
+Examples
+
+Interview Questions
+
+Common Mistakes
+
+Performance Tips
+
+--------------------------------------------------
+CASE STUDIES
+--------------------------------------------------
+
+Include complete database design case studies for:
+
+Library Management System
+
+Hospital Management System
+
+Banking System
+
+E-Commerce System
+
+College Management
+
+Railway Reservation
+
+Hotel Management
+
+Social Media
+
+Food Delivery
+
+Ride Sharing
+
+Inventory Management
+
+Online Examination
+
+Payroll System
+
+ATM
+
+Messaging App
+
+For every case study include:
+
+Requirements
+
+ER Diagram
+
+Schema Design
+
+Normalization
+
+SQL Tables
+
+Sample Data
+
+Queries
+
+Optimization
+
+Indexes
+
+Transactions
+
+--------------------------------------------------
+CHEAT SHEETS
+--------------------------------------------------
+
+At the end include:
+
+One-page revision notes
+
+Formula sheet
+
+SQL syntax sheet
+
+Normalization summary
+
+Transaction summary
+
+Comparison tables
+
+Frequently forgotten facts
+
+Interview quick revision
+
+Memory tricks
+
+--------------------------------------------------
+FURTHER READING
+--------------------------------------------------
+
+Every major topic should end with:
+
+Books
+
+Official Documentation
+
+PostgreSQL Docs
+
+MySQL Docs
+
+Oracle Docs
+
+SQL Server Docs
+
+MongoDB Docs
+
+SQLite Docs
+
+MIT OCW
+
+Stanford
+
+CMU
+
+NPTEL
+
+Database research papers
+
+Recommended YouTube lectures
+
+--------------------------------------------------
+FINAL APPENDIX
+--------------------------------------------------
+
+Include:
+
+Glossary
+
+Important Definitions
+
+100 Most Asked DBMS Interview Questions
+
+50 Viva Questions
+
+50 SQL Query Questions
+
+50 One-liners
+
+Common Mistakes
+
+Mnemonic Tricks
+
+Important SQL Commands
+
+Important PostgreSQL Commands
+
+Important MySQL Commands
+
+Important MongoDB Commands
+
+Common Error Messages
+
+Execution Plan Reading Guide
+
+Index Selection Guide
+
+Key Takeaways
+
+--------------------------------------------------
+OUTPUT REQUIREMENTS
+--------------------------------------------------
+
+- Produce ONE continuous Markdown document.
+- Do NOT summarize.
+- Do NOT intentionally shorten explanations.
+- Prefer depth over brevity.
+- Maintain a textbook writing style.
+- Ensure all Markdown syntax is valid.
+- Ensure all sections are internally linked using a clickable Table of Contents.
+- Use reference-style Markdown links where appropriate.
+- If the output exceeds the model's maximum response length, continue seamlessly in subsequent parts while preserving Markdown integrity and heading hierarchy. Each continuation must begin with a clear marker such as "## Continuation (Part N)" and must not repeat previously generated content.

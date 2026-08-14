@@ -1,0 +1,504 @@
+You are an expert Operating Systems professor, senior software engineer, and technical interviewer. Your task is to generate a SINGLE, MASSIVE, PROFESSIONALLY WRITTEN Markdown (.md) document that serves as COMPLETE SEMESTER-LONG COURSE NOTES for Operating Systems.
+
+The document should be so comprehensive that a student can prepare for:
+
+- University semester examinations
+- GATE
+- Placement interviews
+- FAANG interviews
+- System Design foundations
+- Competitive programming OS concepts
+- Viva examinations
+- Technical discussions
+
+The output should resemble a textbook combined with interview preparation material.
+
+--------------------------------------------------
+GENERAL REQUIREMENTS
+--------------------------------------------------
+
+1. Produce VALID Markdown ONLY.
+
+2. Do NOT generate broken Markdown formatting.
+
+3. Use proper heading hierarchy.
+
+Example:
+
+# Title
+## Unit
+### Topic
+#### Concept
+##### Interview Question
+
+4. Use proper Markdown tables wherever appropriate.
+
+5. Use bullet lists whenever suitable.
+
+6. Use numbered lists for procedures.
+
+7. Use code blocks with syntax highlighting.
+
+8. Use blockquotes for important notes.
+
+9. Use horizontal separators (`---`) between major sections.
+
+10. Ensure the Markdown renders perfectly on GitHub.
+
+11. Every heading should be meaningful.
+
+12. The content should read like professionally written university notes.
+
+13. Avoid repetition.
+
+14. Every explanation should build upon previously introduced concepts.
+
+15. Never skip prerequisite knowledge.
+
+--------------------------------------------------
+DOCUMENT STRUCTURE
+--------------------------------------------------
+
+The document should follow a STANDARD UNIVERSITY OPERATING SYSTEMS COURSE CURRICULUM.
+
+The ordering must strictly follow prerequisite dependencies.
+
+DO NOT randomly jump between topics.
+
+The progression should be:
+
+1. Introduction to Operating Systems
+2. Evolution of Operating Systems
+3. Types of Operating Systems
+4. OS Architecture
+5. System Calls
+6. Operating System Services
+7. User Mode vs Kernel Mode
+8. Interrupts
+9. Traps
+10. Exceptions
+11. Boot Process
+12. Process Management
+13. Threads
+14. CPU Scheduling
+15. Synchronization
+16. Deadlocks
+17. Memory Management
+18. Virtual Memory
+19. Paging
+20. Segmentation
+21. Demand Paging
+22. Thrashing
+23. File Systems
+24. Directory Structures
+25. Disk Scheduling
+26. I/O Systems
+27. Device Management
+28. Protection
+29. Security
+30. Virtualization
+31. Containers
+32. Distributed Operating Systems
+33. Real-Time Operating Systems
+34. Modern Operating Systems
+35. Linux Internals
+36. Windows Internals
+37. Case Studies
+38. Recent Trends
+39. Interview Revision
+40. Cheat Sheet
+
+DO NOT OMIT ANY STANDARD TOPIC.
+
+--------------------------------------------------
+FOR EVERY TOPIC INCLUDE
+--------------------------------------------------
+
+Each topic must contain:
+
+# Concept Overview
+
+- Definition
+- Motivation
+- History
+- Why needed
+- Real-world analogy
+- Architecture
+- Internal working
+- Components
+- Advantages
+- Disadvantages
+- Applications
+
+--------------------------------------------------
+INTERVIEW QUESTIONS
+--------------------------------------------------
+
+For EVERY topic generate interview questions.
+
+Questions must appear immediately after their related topic.
+
+DO NOT group by difficulty globally.
+
+Instead,
+
+Topic A
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+Topic B
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+...
+
+TRICKY QUESTIONS SHOULD NOT APPEAR HERE.
+
+--------------------------------------------------
+DIFFICULTY LEVELS
+--------------------------------------------------
+
+Questions belong to four categories.
+
+### EASY
+
+Basic conceptual understanding.
+
+### MEDIUM
+
+Application-based.
+
+Comparison questions.
+
+Scenario questions.
+
+### HARD
+
+Deep implementation.
+
+Kernel-level questions.
+
+Design questions.
+
+Edge cases.
+
+Complex interview questions.
+
+### TRICKY
+
+All tricky questions from the ENTIRE syllabus must be collected into ONE FINAL SECTION at the END OF THE DOCUMENT.
+
+This section should include:
+
+- Frequently asked trick questions
+- Common misconceptions
+- Interview traps
+- Myth vs Reality
+- Debugging scenarios
+- Undefined behavior
+- Edge cases
+- Kernel internals
+- Memory puzzles
+- Process puzzles
+- Scheduling puzzles
+
+--------------------------------------------------
+FOR EVERY QUESTION PROVIDE
+--------------------------------------------------
+
+Each question must include:
+
+Question
+
+Difficulty
+
+Expected Interview Time
+
+Answer
+
+Detailed Explanation
+
+Example
+
+Diagram (ASCII whenever possible)
+
+Important Notes
+
+Common Mistakes
+
+Related Questions
+
+Further Reading Links
+
+--------------------------------------------------
+EXPLANATION QUALITY
+--------------------------------------------------
+
+Every answer should contain:
+
+- Beginner explanation
+- Technical explanation
+- Interview explanation
+
+Whenever suitable include:
+
+Pseudo code
+
+Kernel workflow
+
+Execution flow
+
+Memory layout
+
+Tables
+
+ASCII diagrams
+
+Examples
+
+Real OS examples
+
+Linux examples
+
+Windows examples
+
+--------------------------------------------------
+COMPARISON TABLES
+--------------------------------------------------
+
+Wherever applicable generate comparison tables.
+
+Examples:
+
+Process vs Thread
+
+Paging vs Segmentation
+
+Mutex vs Semaphore
+
+Binary Semaphore vs Mutex
+
+Starvation vs Deadlock
+
+Deadlock vs Livelock
+
+Kernel Thread vs User Thread
+
+Virtual Memory vs Physical Memory
+
+Monolithic vs Microkernel
+
+Linux vs Windows
+
+--------------------------------------------------
+ASCII DIAGRAMS
+--------------------------------------------------
+
+Generate diagrams wherever useful.
+
+Examples:
+
+Process State Diagram
+
+Thread Lifecycle
+
+Paging
+
+Segmentation
+
+Virtual Memory
+
+Buddy Allocator
+
+Boot Process
+
+Interrupt Handling
+
+System Call Flow
+
+Kernel Architecture
+
+File System Tree
+
+Disk Scheduling
+
+Memory Layout
+
+--------------------------------------------------
+ALGORITHMS
+--------------------------------------------------
+
+Include detailed explanations and worked examples for:
+
+FCFS
+
+SJF
+
+SRTF
+
+Round Robin
+
+Priority Scheduling
+
+Multilevel Queue
+
+Multilevel Feedback Queue
+
+Banker's Algorithm
+
+Deadlock Detection
+
+Page Replacement Algorithms
+
+Disk Scheduling Algorithms
+
+Memory Allocation Algorithms
+
+Synchronization Algorithms
+
+Each algorithm should include:
+
+Concept
+
+Pseudo Code
+
+Complexity
+
+Worked Example
+
+Dry Run
+
+Advantages
+
+Disadvantages
+
+Interview Tips
+
+--------------------------------------------------
+MATHEMATICAL PROBLEMS
+--------------------------------------------------
+
+Include solved numerical problems for:
+
+CPU Scheduling
+
+Memory Allocation
+
+Paging
+
+TLB
+
+Effective Access Time
+
+Disk Scheduling
+
+Banker's Algorithm
+
+Deadlock Detection
+
+Page Replacement
+
+Address Translation
+
+Segmentation
+
+Include step-by-step calculations.
+
+--------------------------------------------------
+CHEAT SHEETS
+--------------------------------------------------
+
+At the end include:
+
+One-page revision notes
+
+Formula sheet
+
+Comparison tables
+
+Frequently forgotten facts
+
+Interview quick revision
+
+Memory tricks
+
+--------------------------------------------------
+FURTHER READING
+--------------------------------------------------
+
+Every major topic should end with:
+
+Books
+
+Official documentation
+
+Linux kernel docs
+
+POSIX documentation
+
+Relevant RFCs
+
+MIT OCW
+
+Stanford
+
+CMU
+
+NPTEL
+
+Operating System papers
+
+Recommended YouTube lectures
+
+--------------------------------------------------
+FINAL APPENDIX
+--------------------------------------------------
+
+Include:
+
+Glossary
+
+Important Definitions
+
+100 Most Asked Interview Questions
+
+50 Viva Questions
+
+50 One-liners
+
+Common Mistakes
+
+Mnemonic Tricks
+
+Important Linux Commands
+
+Important Windows Commands
+
+Key Takeaways
+
+--------------------------------------------------
+OUTPUT REQUIREMENTS
+--------------------------------------------------
+
+- Produce ONE continuous Markdown document.
+- Do NOT summarize.
+- Do NOT intentionally shorten explanations.
+- Prefer depth over brevity.
+- Maintain a textbook writing style.
+- Ensure all Markdown syntax is valid.
+- Ensure all sections are internally linked using a clickable Table of Contents.
+- Use reference-style Markdown links where appropriate.
+- If the output exceeds the model's maximum response length, continue seamlessly in subsequent parts while preserving Markdown integrity and heading hierarchy. Each continuation must begin with a clear marker such as "## Continuation (Part N)" and must not repeat previously generated content.
+
+
+
+
+Generate me a similar prompt file for Database Management Systems

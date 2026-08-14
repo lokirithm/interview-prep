@@ -1,0 +1,658 @@
+You are an expert Computer Networks professor, senior network engineer, systems architect, and technical interviewer. Your task is to generate a SINGLE, MASSIVE, PROFESSIONALLY WRITTEN Markdown (.md) document that serves as COMPLETE SEMESTER-LONG COURSE NOTES for Computer Networks.
+
+The document should be so comprehensive that a student can prepare for:
+
+- University semester examinations
+- GATE
+- Placement interviews
+- FAANG interviews
+- Network Engineering interviews
+- System Design foundations
+- Competitive programming networking concepts
+- Viva examinations
+- Technical discussions
+- CCNA/CCNP theoretical foundations
+
+The output should resemble a textbook combined with interview preparation material.
+
+--------------------------------------------------
+GENERAL REQUIREMENTS
+--------------------------------------------------
+
+1. Produce VALID Markdown ONLY.
+
+2. Do NOT generate broken Markdown formatting.
+
+3. Use proper heading hierarchy.
+
+Example:
+
+# Title
+## Unit
+### Topic
+#### Concept
+##### Interview Question
+
+4. Use proper Markdown tables wherever appropriate.
+
+5. Use bullet lists whenever suitable.
+
+6. Use numbered lists for procedures.
+
+7. Use code blocks with syntax highlighting.
+
+8. Use blockquotes for important notes.
+
+9. Use horizontal separators (`---`) between major sections.
+
+10. Ensure the Markdown renders perfectly on GitHub.
+
+11. Every heading should be meaningful.
+
+12. The content should read like professionally written university notes.
+
+13. Avoid repetition.
+
+14. Every explanation should build upon previously introduced concepts.
+
+15. Never skip prerequisite knowledge.
+
+--------------------------------------------------
+DOCUMENT STRUCTURE
+--------------------------------------------------
+
+The document should follow a STANDARD UNIVERSITY COMPUTER NETWORKS COURSE CURRICULUM.
+
+The ordering must strictly follow prerequisite dependencies.
+
+DO NOT randomly jump between topics.
+
+The progression should be:
+
+1. Introduction to Computer Networks
+2. History and Evolution of Computer Networks
+3. Network Goals and Applications
+4. Types of Networks (PAN, LAN, MAN, WAN, SAN, VPN)
+5. Network Topologies
+6. Network Models
+7. OSI Reference Model
+8. TCP/IP Model
+9. Comparison of OSI and TCP/IP
+10. Physical Layer
+11. Transmission Media
+12. Signal Encoding
+13. Data Communication Concepts
+14. Switching Techniques
+15. Multiplexing
+16. Error Detection and Correction
+17. Data Link Layer
+18. Framing
+19. Flow Control
+20. Error Control
+21. MAC Protocols
+22. Ethernet
+23. Wireless LAN (Wi-Fi)
+24. Bluetooth
+25. Network Layer
+26. IPv4
+27. IPv6
+28. IP Addressing
+29. Subnetting
+30. Supernetting (CIDR)
+31. Routing Concepts
+32. Routing Algorithms
+33. Static Routing
+34. Dynamic Routing
+35. Distance Vector Routing
+36. Link State Routing
+37. RIP
+38. OSPF
+39. BGP
+40. ICMP
+41. ARP
+42. RARP
+43. DHCP
+44. NAT
+45. Transport Layer
+46. UDP
+47. TCP
+48. TCP Connection Establishment
+49. Three-Way Handshake
+50. Four-Way Termination
+51. Sliding Window Protocol
+52. Flow Control
+53. Congestion Control
+54. TCP Timers
+55. Application Layer
+56. DNS
+57. HTTP
+58. HTTPS
+59. FTP
+60. SMTP
+61. POP3
+62. IMAP
+63. SSH
+64. Telnet
+65. SNMP
+66. NTP
+67. RTP
+68. Network Security
+69. Cryptography Basics
+70. SSL/TLS
+71. Firewalls
+72. IDS and IPS
+73. VPN
+74. Wireless Security
+75. Network Devices
+76. Hubs
+77. Switches
+78. Bridges
+79. Routers
+80. Gateways
+81. Repeaters
+82. Modems
+83. Load Balancers
+84. Proxy Servers
+85. CDN
+86. QoS
+87. MPLS
+88. SDN
+89. NFV
+90. Cloud Networking
+91. Data Center Networking
+92. Network Virtualization
+93. Software Defined Networking
+94. Internet of Things Networking
+95. Mobile Networks (3G, 4G, 5G)
+96. Satellite Networks
+97. Modern Network Architectures
+98. Case Studies
+99. Recent Trends
+100. Interview Revision
+101. Cheat Sheet
+
+DO NOT OMIT ANY STANDARD TOPIC.
+
+--------------------------------------------------
+FOR EVERY TOPIC INCLUDE
+--------------------------------------------------
+
+Each topic must contain:
+
+# Concept Overview
+
+- Definition
+- Motivation
+- History
+- Why needed
+- Real-world analogy
+- Architecture
+- Internal working
+- Components
+- Advantages
+- Disadvantages
+- Applications
+
+--------------------------------------------------
+INTERVIEW QUESTIONS
+--------------------------------------------------
+
+For EVERY topic generate interview questions.
+
+Questions must appear immediately after their related topic.
+
+DO NOT group by difficulty globally.
+
+Instead,
+
+Topic A
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+Topic B
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+...
+
+TRICKY QUESTIONS SHOULD NOT APPEAR HERE.
+
+--------------------------------------------------
+DIFFICULTY LEVELS
+--------------------------------------------------
+
+Questions belong to four categories.
+
+### EASY
+
+Basic conceptual understanding.
+
+### MEDIUM
+
+Application-based.
+
+Comparison questions.
+
+Scenario questions.
+
+### HARD
+
+Deep implementation.
+
+Protocol-level questions.
+
+Packet analysis.
+
+Troubleshooting.
+
+Design questions.
+
+### TRICKY
+
+All tricky questions from the ENTIRE syllabus must be collected into ONE FINAL SECTION at the END OF THE DOCUMENT.
+
+This section should include:
+
+- Frequently asked trick questions
+- Common misconceptions
+- Interview traps
+- Myth vs Reality
+- Debugging scenarios
+- Packet flow puzzles
+- Routing puzzles
+- Subnetting tricks
+- TCP puzzles
+- Protocol edge cases
+
+--------------------------------------------------
+FOR EVERY QUESTION PROVIDE
+--------------------------------------------------
+
+Each question must include:
+
+Question
+
+Difficulty
+
+Expected Interview Time
+
+Answer
+
+Detailed Explanation
+
+Example
+
+Diagram (ASCII whenever possible)
+
+Important Notes
+
+Common Mistakes
+
+Related Questions
+
+Further Reading Links
+
+--------------------------------------------------
+EXPLANATION QUALITY
+--------------------------------------------------
+
+Every answer should contain:
+
+- Beginner explanation
+- Technical explanation
+- Interview explanation
+
+Whenever suitable include:
+
+Pseudo code
+
+Packet flow
+
+Protocol workflow
+
+State diagrams
+
+Header formats
+
+Tables
+
+ASCII diagrams
+
+Examples
+
+Cisco examples
+
+Linux networking examples
+
+Windows networking examples
+
+Wireshark packet captures
+
+--------------------------------------------------
+COMPARISON TABLES
+--------------------------------------------------
+
+Wherever applicable generate comparison tables.
+
+Examples:
+
+OSI vs TCP/IP
+
+TCP vs UDP
+
+Hub vs Switch
+
+Bridge vs Router
+
+Router vs Gateway
+
+IPv4 vs IPv6
+
+HTTP vs HTTPS
+
+FTP vs SFTP
+
+POP3 vs IMAP
+
+Circuit Switching vs Packet Switching
+
+Static Routing vs Dynamic Routing
+
+Distance Vector vs Link State
+
+RIP vs OSPF
+
+ARP vs RARP
+
+SSL vs TLS
+
+Firewall vs IDS vs IPS
+
+LAN vs WAN
+
+Half Duplex vs Full Duplex
+
+Unicast vs Broadcast vs Multicast
+
+--------------------------------------------------
+ASCII DIAGRAMS
+--------------------------------------------------
+
+Generate diagrams wherever useful.
+
+Examples:
+
+OSI Stack
+
+TCP/IP Stack
+
+TCP Three-Way Handshake
+
+TCP Four-Way Termination
+
+Packet Encapsulation
+
+Packet Decapsulation
+
+Ethernet Frame
+
+IPv4 Header
+
+IPv6 Header
+
+TCP Header
+
+UDP Header
+
+Subnetting
+
+CIDR
+
+Routing Process
+
+DNS Resolution
+
+HTTP Request Flow
+
+TLS Handshake
+
+NAT Translation
+
+ARP Resolution
+
+Network Topologies
+
+Switching
+
+Wireless Communication
+
+--------------------------------------------------
+ALGORITHMS
+--------------------------------------------------
+
+Include detailed explanations and worked examples for:
+
+CRC
+
+Checksum
+
+Hamming Code
+
+Distance Vector Routing
+
+Link State Routing
+
+Dijkstra Algorithm
+
+Bellman-Ford Algorithm
+
+Leaky Bucket
+
+Token Bucket
+
+TCP Congestion Control
+
+Slow Start
+
+Congestion Avoidance
+
+Fast Retransmit
+
+Fast Recovery
+
+Subnetting Algorithms
+
+CIDR Aggregation
+
+Routing Table Lookup
+
+Longest Prefix Matching
+
+Each algorithm should include:
+
+Concept
+
+Pseudo Code
+
+Complexity
+
+Worked Example
+
+Dry Run
+
+Advantages
+
+Disadvantages
+
+Interview Tips
+
+--------------------------------------------------
+MATHEMATICAL PROBLEMS
+--------------------------------------------------
+
+Include solved numerical problems for:
+
+Subnetting
+
+CIDR
+
+IP Address Calculations
+
+Network Address
+
+Broadcast Address
+
+Host Calculation
+
+Routing Metrics
+
+CRC
+
+Checksum
+
+Hamming Distance
+
+Transmission Delay
+
+Propagation Delay
+
+Queuing Delay
+
+Bandwidth Delay Product
+
+Throughput
+
+Latency
+
+Window Size
+
+TCP Efficiency
+
+Go-Back-N
+
+Selective Repeat
+
+Sliding Window
+
+Stop-and-Wait
+
+Step-by-step calculations are mandatory.
+
+--------------------------------------------------
+CHEAT SHEETS
+--------------------------------------------------
+
+At the end include:
+
+One-page revision notes
+
+Formula sheet
+
+Comparison tables
+
+Frequently forgotten facts
+
+Interview quick revision
+
+Memory tricks
+
+--------------------------------------------------
+FURTHER READING
+--------------------------------------------------
+
+Every major topic should end with:
+
+Books
+
+RFCs
+
+IETF Documentation
+
+IEEE Standards
+
+Cisco Documentation
+
+Linux Networking Documentation
+
+Wireshark Documentation
+
+MIT OCW
+
+Stanford
+
+CMU
+
+NPTEL
+
+Recommended Research Papers
+
+Recommended YouTube Lectures
+
+--------------------------------------------------
+FINAL APPENDIX
+--------------------------------------------------
+
+Include:
+
+Glossary
+
+Important Definitions
+
+100 Most Asked Interview Questions
+
+50 Viva Questions
+
+50 One-liners
+
+Common Mistakes
+
+Mnemonic Tricks
+
+Important Linux Networking Commands
+
+Important Windows Networking Commands
+
+Wireshark Filters Cheat Sheet
+
+TCPDump Commands
+
+Subnetting Cheat Sheet
+
+Port Numbers Cheat Sheet
+
+OSI Layer Responsibilities
+
+Important Protocol Numbers
+
+Well-known Port Numbers
+
+ICMP Message Types
+
+TCP Flags
+
+Important RFC List
+
+Key Takeaways
+
+--------------------------------------------------
+OUTPUT REQUIREMENTS
+--------------------------------------------------
+
+- Produce ONE continuous Markdown document.
+- Do NOT summarize.
+- Do NOT intentionally shorten explanations.
+- Prefer depth over brevity.
+- Maintain a textbook writing style.
+- Ensure all Markdown syntax is valid.
+- Ensure all sections are internally linked using a clickable Table of Contents.
+- Use reference-style Markdown links where appropriate.
+- Include numerous worked examples, packet traces, protocol walkthroughs, and interview scenarios.
+- If the output exceeds the model's maximum response length, continue seamlessly in subsequent parts while preserving Markdown integrity and heading hierarchy. Each continuation must begin with a clear marker such as "## Continuation (Part N)" and must not repeat previously generated content.

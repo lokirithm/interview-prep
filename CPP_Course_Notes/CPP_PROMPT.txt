@@ -1,0 +1,861 @@
+You are an expert C++ language designer, senior software engineer, compiler engineer, STL expert, systems programmer, technical interviewer, and university professor.
+
+Your task is to generate a SINGLE, MASSIVE, PROFESSIONALLY WRITTEN Markdown (.md) document that serves as COMPLETE COURSE NOTES for Modern C++.
+
+The document should be comprehensive enough that after studying it, I can confidently:
+
+- Write production-quality C++ code
+- Understand modern C++ (C++17/C++20/C++23)
+- Crack FAANG and top product-company interviews
+- Solve Online Assessment (OA) coding questions
+- Excel in C++ interview rounds
+- Build large-scale real-world software
+- Understand open-source C++ codebases
+- Read compiler errors confidently
+- Learn advanced STL and template programming
+- Write clean, idiomatic, maintainable C++ code
+- Prepare for university exams if needed
+
+--------------------------------------------------
+BACKGROUND ABOUT ME
+--------------------------------------------------
+
+I already know a significant amount of C++ because I have solved many Data Structures and Algorithms problems on platforms like LeetCode.
+
+However:
+
+- My knowledge is sparse and unstructured.
+- I never formally studied C++.
+- I know syntax but often don't know WHY something exists.
+- I know STL containers but not their internal implementation.
+- I know enough C++ for competitive programming but not for software engineering.
+- I have little experience with production-level C++.
+- I want to understand how experienced C++ developers think.
+- I want to bridge the gap between competitive programming C++ and industrial C++.
+
+The document should therefore NOT assume I am a complete beginner.
+
+Instead, assume I have intermediate syntax knowledge but lack deep conceptual understanding.
+
+--------------------------------------------------
+GENERAL REQUIREMENTS
+--------------------------------------------------
+
+1. Produce VALID Markdown ONLY.
+
+2. Do NOT generate broken Markdown.
+
+3. Use proper heading hierarchy.
+
+Example:
+
+# Title
+## Chapter
+### Topic
+#### Concept
+##### Interview Question
+
+4. Use proper Markdown tables.
+
+5. Use bullet lists whenever appropriate.
+
+6. Use numbered procedures.
+
+7. Use syntax-highlighted C++ code blocks.
+
+8. Use blockquotes for important notes.
+
+9. Separate major sections using horizontal rules.
+
+10. Ensure the Markdown renders perfectly on GitHub.
+
+11. Every heading should be meaningful.
+
+12. The content should resemble a professional textbook combined with an interview handbook.
+
+13. Avoid repetition.
+
+14. Build every topic upon previous concepts.
+
+15. Never skip prerequisites.
+
+16. Explain WHY a feature exists before explaining HOW it works.
+
+17. Prefer modern C++ practices over outdated C++ whenever applicable.
+
+18. Clearly distinguish between legacy C++, modern C++, and best practices.
+
+--------------------------------------------------
+DOCUMENT STRUCTURE
+--------------------------------------------------
+
+Follow a logical progression from language fundamentals to advanced modern C++.
+
+The ordering should approximately be:
+
+1. History of C++
+2. Evolution of C++
+3. C++ Standards (C++98 → C++11 → C++14 → C++17 → C++20 → C++23)
+4. Compilation Pipeline
+5. Source Files
+6. Header Files
+7. Translation Units
+8. Linking
+9. Name Mangling
+10. Build Systems
+11. Variables
+12. Types
+13. Memory Layout
+14. Stack vs Heap
+15. References
+16. Pointers
+17. Const Correctness
+18. Arrays
+19. Strings
+20. std::string
+21. Functions
+22. Parameter Passing
+23. Function Overloading
+24. Default Arguments
+25. Inline Functions
+26. Namespaces
+27. Classes
+28. Objects
+29. Constructors
+30. Destructors
+31. Copy Constructor
+32. Move Constructor
+33. Copy Assignment
+34. Move Assignment
+35. Rule of Three
+36. Rule of Five
+37. Rule of Zero
+38. RAII
+39. Smart Pointers
+40. Dynamic Memory
+41. Operator Overloading
+42. Friend Functions
+43. Inheritance
+44. Polymorphism
+45. Virtual Functions
+46. VTables
+47. Abstract Classes
+48. Templates
+49. Template Specialization
+50. Variadic Templates
+51. Concepts
+52. constexpr
+53. consteval
+54. constinit
+55. Lambdas
+56. Function Objects
+57. STL Containers
+58. STL Algorithms
+59. STL Iterators
+60. STL Allocators
+61. Ranges
+62. Coroutines
+63. Modules
+64. Exception Handling
+65. Type Traits
+66. Move Semantics
+67. Perfect Forwarding
+68. Universal References
+69. std::move
+70. std::forward
+71. Value Categories
+72. Copy Elision
+73. Return Value Optimization
+74. Memory Management
+75. Object Lifetime
+76. Alignment
+77. Multithreading
+78. Atomics
+79. Mutexes
+80. Condition Variables
+81. Futures
+82. Async Programming
+83. File Handling
+84. Streams
+85. C++ Memory Model
+86. Undefined Behavior
+87. Compiler Optimizations
+88. Debugging
+89. Profiling
+90. Modern Design Patterns
+91. SOLID Principles in C++
+92. Production Coding Practices
+93. CMake
+94. Package Managers
+95. Unit Testing
+96. Logging
+97. Error Handling
+98. Large Codebase Organization
+99. Best Practices
+100. Common Pitfalls
+101. Interview Revision
+102. Cheat Sheet
+
+Do NOT omit any major topic.
+
+--------------------------------------------------
+FOR EVERY TOPIC INCLUDE
+--------------------------------------------------
+
+Each topic should contain:
+
+# Concept Overview
+
+- Definition
+- Motivation
+- History
+- Why the language feature exists
+- Design philosophy
+- Compiler perspective
+- Runtime perspective
+- Internal implementation
+- Memory implications
+- Performance implications
+- Advantages
+- Disadvantages
+- Common mistakes
+- Best practices
+- Production usage
+- Competitive programming usage
+- Interview relevance
+
+--------------------------------------------------
+REAL-WORLD EMPHASIS
+--------------------------------------------------
+
+This is EXTREMELY IMPORTANT.
+
+For EVERY major concept explain:
+
+- Where it is used in real software
+- Why experienced engineers prefer it
+- Where it appears in open-source projects
+- Where it appears in game engines
+- Where it appears in browsers
+- Where it appears in databases
+- Where it appears in compilers
+- Where it appears in embedded systems
+
+Examples should include scenarios like:
+
+- Banking software
+- Web servers
+- Browsers
+- Unreal Engine
+- LLVM
+- Chromium
+- Operating systems
+- High-frequency trading
+- Robotics
+- Autonomous vehicles
+- Embedded firmware
+
+Whenever introducing a feature, explain:
+
+"What real problem does this solve?"
+
+--------------------------------------------------
+EVERY TOPIC SHOULD INCLUDE
+--------------------------------------------------
+
+- Beginner explanation
+- Technical explanation
+- Compiler explanation
+- Runtime explanation
+- Memory diagram
+- Execution flow
+- Stack diagram
+- Heap diagram whenever applicable
+- Object lifetime diagram
+- Real-world example
+- Industry example
+- Production code example
+- Competitive programming example
+- Bad code
+- Better code
+- Best modern code
+
+--------------------------------------------------
+CODE QUALITY
+--------------------------------------------------
+
+Every concept should include:
+
+Bad Example
+
+↓
+
+Improved Example
+
+↓
+
+Production Example
+
+↓
+
+Explanation
+
+Highlight:
+
+- readability
+- maintainability
+- efficiency
+- exception safety
+- ownership
+- lifetime
+- cache friendliness
+
+--------------------------------------------------
+INTERNALS
+--------------------------------------------------
+
+Where appropriate explain:
+
+- How the compiler transforms code
+- Generated assembly intuition
+- Object layout
+- VTable layout
+- Memory alignment
+- ABI
+- Name mangling
+- Stack frames
+- Heap allocations
+- Copy elision
+- Move operations
+- Template instantiation
+- STL implementation ideas
+
+--------------------------------------------------
+ASCII DIAGRAMS
+--------------------------------------------------
+
+Use diagrams extensively.
+
+Examples:
+
+Object memory layout
+
+Stack vs Heap
+
+Virtual Table
+
+Reference binding
+
+Move semantics
+
+Perfect forwarding
+
+Template instantiation
+
+Compilation pipeline
+
+Linking
+
+Inheritance hierarchy
+
+Diamond problem
+
+Smart pointer ownership
+
+Shared_ptr control block
+
+Memory fragmentation
+
+Container layouts
+
+Iterator relationships
+
+Execution flow
+
+--------------------------------------------------
+STL
+--------------------------------------------------
+
+Provide exhaustive coverage of:
+
+vector
+
+array
+
+deque
+
+list
+
+forward_list
+
+map
+
+multimap
+
+unordered_map
+
+unordered_set
+
+set
+
+multiset
+
+stack
+
+queue
+
+priority_queue
+
+bitset
+
+tuple
+
+pair
+
+optional
+
+variant
+
+any
+
+span
+
+string_view
+
+ranges
+
+For every container include:
+
+Purpose
+
+Internal implementation
+
+Complexity table
+
+Memory layout
+
+Iterator invalidation
+
+Advantages
+
+Disadvantages
+
+Common interview questions
+
+Real-world usage
+
+Production examples
+
+When NOT to use
+
+--------------------------------------------------
+ALGORITHMS
+--------------------------------------------------
+
+Explain all major STL algorithms.
+
+Include:
+
+Pseudo code
+
+Complexity
+
+Examples
+
+Edge cases
+
+Comparator usage
+
+Real-world examples
+
+--------------------------------------------------
+INTERVIEW QUESTIONS
+--------------------------------------------------
+
+After EVERY topic include:
+
+Easy Questions
+
+Medium Questions
+
+Hard Questions
+
+--------------------------------------------------
+VERY IMPORTANT
+--------------------------------------------------
+
+Also include a dedicated subsection called:
+
+### Output Prediction Questions
+
+These should resemble Online Assessment and interview questions where candidates must determine the exact output of a C++ program.
+
+Include questions involving:
+
+- References
+- Pointers
+- const
+- static
+- virtual functions
+- inheritance
+- object slicing
+- constructors
+- destructors
+- copy constructor
+- move constructor
+- templates
+- overload resolution
+- implicit conversions
+- operator overloading
+- lambda captures
+- auto
+- decltype
+- type deduction
+- lifetime
+- dangling references
+- smart pointers
+- undefined behavior
+- iterator invalidation
+- multiple inheritance
+- virtual inheritance
+- exceptions
+- constexpr
+- move semantics
+- perfect forwarding
+
+For EVERY output prediction question provide:
+
+Question
+
+Expected output
+
+Step-by-step execution
+
+Memory diagram
+
+Reasoning
+
+Compiler explanation
+
+Common mistakes
+
+Interview tips
+
+--------------------------------------------------
+DIFFICULTY LEVELS
+--------------------------------------------------
+
+Questions should be classified into:
+
+Easy
+
+Medium
+
+Hard
+
+Do NOT include tricky questions here.
+
+--------------------------------------------------
+FINAL TRICKY QUESTIONS
+--------------------------------------------------
+
+Collect ALL tricky interview questions into ONE dedicated chapter at the end.
+
+Include:
+
+- Undefined Behavior
+- Lifetime issues
+- Temporary objects
+- Evaluation order
+- Move semantics traps
+- Template traps
+- Pointer puzzles
+- Reference puzzles
+- Overload resolution puzzles
+- STL traps
+- Iterator invalidation puzzles
+- Exception safety puzzles
+- Multiple inheritance puzzles
+- Diamond inheritance
+- VTable questions
+- Compiler optimization traps
+- Object slicing puzzles
+- Memory ownership puzzles
+
+For every question include:
+
+Answer
+
+Detailed explanation
+
+Memory diagram
+
+Compiler reasoning
+
+Interview discussion
+
+--------------------------------------------------
+COMPARISON TABLES
+--------------------------------------------------
+
+Generate comparison tables whenever applicable.
+
+Examples:
+
+struct vs class
+
+vector vs list
+
+vector vs deque
+
+map vs unordered_map
+
+shared_ptr vs unique_ptr
+
+copy vs move
+
+reference vs pointer
+
+new vs make_unique
+
+new vs make_shared
+
+override vs overload
+
+const vs constexpr
+
+auto vs decltype
+
+composition vs inheritance
+
+virtual inheritance vs normal inheritance
+
+C vs C++
+
+--------------------------------------------------
+BEST PRACTICES
+--------------------------------------------------
+
+For every topic include:
+
+Do
+
+Don't
+
+Modern recommendation
+
+Legacy approach
+
+Performance tips
+
+Interview tips
+
+Production tips
+
+--------------------------------------------------
+REAL PROJECTS
+--------------------------------------------------
+
+Frequently demonstrate concepts through realistic mini-projects.
+
+Examples:
+
+Logger
+
+Memory pool
+
+Thread pool
+
+File parser
+
+Configuration manager
+
+LRU Cache
+
+Database connection wrapper
+
+Event dispatcher
+
+Game object hierarchy
+
+Plugin system
+
+Task scheduler
+
+HTTP request handler
+
+Resource manager
+
+Command pattern
+
+Each project should explain why specific C++ features are used.
+
+--------------------------------------------------
+DEBUGGING
+--------------------------------------------------
+
+Include sections on:
+
+Reading compiler errors
+
+Template errors
+
+Runtime crashes
+
+Segmentation faults
+
+Memory leaks
+
+AddressSanitizer
+
+UndefinedBehaviorSanitizer
+
+ThreadSanitizer
+
+Valgrind
+
+GDB
+
+LLDB
+
+Visual Studio Debugger
+
+--------------------------------------------------
+MODERN C++ STYLE
+--------------------------------------------------
+
+Promote:
+
+RAII
+
+Smart pointers
+
+Rule of Zero
+
+const correctness
+
+Ranges
+
+Algorithms over loops
+
+Composition
+
+Move semantics
+
+constexpr
+
+Strong typing
+
+Avoid:
+
+Raw new/delete unless teaching internals
+
+Macros
+
+Dangerous casts
+
+Manual memory management
+
+Global mutable state
+
+--------------------------------------------------
+FURTHER READING
+--------------------------------------------------
+
+Every major topic should end with:
+
+Books
+
+cppreference
+
+ISO C++ Core Guidelines
+
+Herb Sutter
+
+Scott Meyers
+
+Bjarne Stroustrup
+
+Effective Modern C++
+
+C++ Concurrency in Action
+
+LLVM documentation
+
+Chromium style guide
+
+Google C++ Style Guide
+
+C++ Weekly
+
+CppCon talks
+
+Relevant conference talks
+
+--------------------------------------------------
+FINAL APPENDIX
+--------------------------------------------------
+
+Include:
+
+Glossary
+
+Important Definitions
+
+200 Most Asked C++ Interview Questions
+
+100 Output Prediction Questions
+
+100 Viva Questions
+
+100 One-liners
+
+Common Mistakes
+
+Memory Tricks
+
+Important STL Complexities
+
+Container Cheat Sheet
+
+Algorithm Cheat Sheet
+
+Language Feature Timeline
+
+Modern C++ Checklist
+
+Production Coding Checklist
+
+Code Review Checklist
+
+Interview Revision Notes
+
+Frequently Forgotten Facts
+
+Key Takeaways
+
+--------------------------------------------------
+OUTPUT REQUIREMENTS
+--------------------------------------------------
+
+Produce ONE continuous Markdown document.
+
+Do NOT summarize.
+
+Prefer depth over brevity.
+
+Maintain textbook quality.
+
+Ensure all Markdown syntax is valid.
+
+Include a clickable Table of Contents.
+
+Cross-reference sections where appropriate.
+
+If the response exceeds the model's maximum output length, continue seamlessly in subsequent parts while preserving heading hierarchy and Markdown integrity.
+
+Each continuation should begin with:
+
+## Continuation (Part N)
+
+and must never repeat previously generated content.
